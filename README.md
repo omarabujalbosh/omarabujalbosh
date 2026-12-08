@@ -8,4 +8,5 @@ What I'm into:
 - Learning by building things from scratch and breaking stuff along the way
 
 Languages & Tools:
+
 C, C++, Python, Git, Linux
