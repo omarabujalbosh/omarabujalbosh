@@ -8,5 +8,4 @@ What I'm into:
 - Learning by building things from scratch and breaking stuff along the way
 
 Languages & Tools:
-- C, C++ (core focus)
-- Python, Dart, Git, Linux
+C, C++, Python, Git, Linux
